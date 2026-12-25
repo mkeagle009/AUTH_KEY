@@ -9,13 +9,13 @@
     {
       "license_key": "TEST-FREE-0001",
       "device_id": "",
-      "hwid_allow": false,
+      "hwid_allow": 0,
       "expiry": "2027-12-31"
     },
     {
       "license_key": "TEST-EXPIRED-0001",
       "device_id": "",
-      "hwid_allow": false,
+      "hwid_allow": 0,
       "expiry": "2025-01-01"
     }
   ]
